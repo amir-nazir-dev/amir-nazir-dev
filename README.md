@@ -40,6 +40,8 @@ I specialize in creating **user-friendly**, **high-performance apps** for both *
 
 ## 📫 Contact Me
 
+Click the links below to connect with me (recommended: right-click and "Open in new tab" or Ctrl+Click):
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amirnazir660/)  
 [![Email](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:raisamir660@gmail.com)
 
