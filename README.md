@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Amir 👋  
+### 🚀 Mobile App Developer | Flutter & React Native Specialist  
 
-<!--
-**Amir-Nazir-660/Amir-Nazir-660** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Mobile App Developer** with expertise in building **cross-platform mobile applications** using **Flutter** and **React Native**.  
+I specialize in creating **user-friendly**, **high-performance apps** for both **iOS and Android**, and I’m passionate about crafting **engaging mobile experiences** while solving complex challenges through innovative solutions.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack  
+
+- **Mobile Development:**  
+  - Flutter (Cross-platform development)  
+  - React Native (iOS & Android)  
+
+- **Backend & APIs:**  
+  - RESTful APIs & third-party integrations  
+  - Database management & scalable architectures  
+
+- **Core Skills:**  
+  - State management (Provider, GetX, Redux, etc.)  
+  - Native device features & integrations  
+  - End-to-end mobile app lifecycle: **Design → Development → Testing → Deployment**  
+
+---
+
+## 🌟 What I Do  
+
+✅ Build new mobile applications from scratch  
+✅ Enhance and optimize existing apps  
+✅ Deliver cross-platform solutions with smooth performance  
+✅ Integrate backend services & APIs seamlessly  
+
+---
+
+## 📌 Featured Projects  
+
+🚧 *Coming soon – stay tuned for project showcases!*  
+
+---
+
+## 📫 Let's Connect  
+
+- GitHub: [Amir-Nazir-660](https://github.com/Amir-Nazir-660)  
+- LinkedIn: *https://www.linkedin.com/in/amirnazir660/*  
+- Email: *raisamir660@gmail.com*  
+
+---
+
+⭐️ From [Amir-Nazir-660](https://github.com/Amir-Nazir-660)
