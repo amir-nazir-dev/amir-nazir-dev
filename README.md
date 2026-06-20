@@ -1,50 +1,57 @@
-# Hi, I'm Amir 👋  
-### 🚀 Mobile App Developer | Flutter & React Native Specialist  
+# Hi, I'm Amir 👋
 
-I'm a **Mobile App Developer** with expertise in building **cross-platform mobile applications** using **Flutter** and **React Native**.  
-I specialize in creating **user-friendly**, **high-performance apps** for both **iOS and Android**, and I’m passionate about crafting **engaging mobile experiences** while solving complex challenges through innovative solutions.  
+  ### Mobile App Developer · Flutter & React Native · 4+ Years Experience
 
----
+  I'm a Mobile App Developer with **4+ years of experience** building high-quality, cross-platform mobile applications. I specialize in **Flutter** and **React Native**, delivering
+  polished, performant apps for both **iOS and Android** — from initial concept through to App Store deployment.
 
-## 🛠️ Tech Stack  
+  ---
 
-- **Mobile Development:**  
-  - Flutter (Cross-platform development)  
-  - React Native (iOS & Android)  
+  ## Tech Stack
 
-- **Backend & APIs:**  
-  - RESTful APIs & third-party integrations  
-  - Database management & scalable architectures  
+  **Mobile**
+  - Flutter — cross-platform development with a single codebase
+  - React Native — native iOS & Android experiences
 
-- **Core Skills:**  
-  - State management (Provider, GetX, Redux, etc.)  
-  - Native device features & integrations  
-  - End-to-end mobile app lifecycle: **Design → Development → Testing → Deployment**  
+  **Backend & Integration**
+  - RESTful APIs & third-party service integrations
+  - Firebase, cloud databases & scalable backend architectures
 
----
+  **Core Expertise**
+  - State management — Provider, GetX, Riverpod, Redux, BLoC
+  - Native device APIs — camera, GPS, push notifications, biometrics
+  - App architecture — clean architecture, MVVM, feature-based structuring
+  - Full lifecycle — Design → Development → Testing → Deployment
 
-## 🌟 What I Do  
+  ---
 
-✅ Build new mobile applications from scratch  
-✅ Enhance and optimize existing apps  
-✅ Deliver cross-platform solutions with smooth performance  
-✅ Integrate backend services & APIs seamlessly  
+  ## Featured Projects
 
----
+  ### Prescription Analyzer
+  > AI-powered assistant that helps users understand their medications quickly, safely, and accurately — no more guessing what your doctor prescribed.
 
-## 📌 Featured Projects  
+  **Built with:** Flutter
 
-🚧 *Coming soon – stay tuned for project showcases!*  
+   [![Google
+  Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.medscan.prescriptionanalyzer)
 
----
+  ---
 
-## 📫 Contact Me
+  ### Balbu
+  > A fun and educational app for kids, young learners, and adults alike — covering learning basics, casual games, and creative activities for the whole family.
 
-Click the links below to connect with me (recommended: right-click and "Open in new tab" or Ctrl+Click):
+  **Built with:** React Native
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amirnazir660/)  
-[![Email](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:raisamir660@gmail.com)
+  [![Google
+  Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.kidslearning.vn)
 
----
+  ---
 
-⭐️ From [Amir-Nazir-660](https://github.com/Amir-Nazir-660)
+  ## Connect
+
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amirnazir660/)
+  [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raisamir660@gmail.com)
+
+  ---
+
+  *[Amir-Nazir-660](https://github.com/Amir-Nazir-660)*
