@@ -100,10 +100,6 @@ I'm a **Mobile App Developer with 4+ years of experience** building polished, hi
 
 ## GitHub Statistics
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=amir-nazir-dev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amir-nazir-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=amir-nazir-dev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
